@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'english.dart';
 import 'my_language.dart';
 import 'science.dart';
+import 'science_3_intermediate.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -82,6 +83,21 @@ class HomePage extends StatelessWidget {
                 child: Padding(
                   padding: EdgeInsets.symmetric(vertical: 12.0),
                   child: Center(child: Text('العلوم - سادس ابتدائي')),
+                ),
+              ),
+            ),
+            const SizedBox(height: 20),
+            ElevatedButton(
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (_) => const Science3IntermediatePage(),
+                ),
+              ),
+              child: const SizedBox(
+                width: double.infinity,
+                child: Padding(
+                  padding: EdgeInsets.symmetric(vertical: 12.0),
+                  child: Center(child: Text('علوم 3 متوسط')),
                 ),
               ),
             ),
