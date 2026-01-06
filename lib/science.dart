@@ -113,7 +113,7 @@ class _SciencePageState extends State<SciencePage> {
       }
     });
     Future.delayed(const Duration(seconds: 1), () {
-      this.setState(() {
+      setState(() {
         if (currentQuestionIndex < questions.length - 1) {
           currentQuestionIndex++;
         } else {

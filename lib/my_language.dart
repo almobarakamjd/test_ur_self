@@ -91,7 +91,7 @@ class _MyLanguagePageState extends State<MyLanguagePage> {
       }
     });
     Future.delayed(const Duration(seconds: 1), () {
-      this.setState(() {
+      setState(() {
         if (currentQuestionIndex < questions.length - 1) {
           currentQuestionIndex++;
         } else {

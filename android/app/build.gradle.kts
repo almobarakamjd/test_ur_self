@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.english_test"
+    namespace = "com.example.test_ur_self"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 

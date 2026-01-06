@@ -41,7 +41,7 @@ class _EnglishPageState extends State<EnglishPage> {
       final decoded = json.decode(raw);
       List<dynamic> questions;
       if (decoded is List) {
-        questions = decoded as List<dynamic>;
+        questions = decoded;
         if (subject.isEmpty) subject = 'English';
         totalQuestions += questions.length;
       } else {
@@ -103,7 +103,7 @@ class _EnglishPageState extends State<EnglishPage> {
       }
     });
     Future.delayed(const Duration(seconds: 1), () {
-      this.setState(() {
+      setState(() {
         if (currentQuestionIndex < questions.length - 1) {
           currentQuestionIndex++;
         } else {

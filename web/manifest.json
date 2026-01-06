@@ -1,6 +1,6 @@
 {
-    "name": "english_test",
-    "short_name": "english_test",
+    "name": "test_ur_self",
+    "short_name": "test_ur_self",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
