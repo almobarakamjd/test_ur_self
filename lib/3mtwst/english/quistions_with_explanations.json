@@ -1,0 +1,2602 @@
+[
+  {
+    "id": 1,
+    "category": "Present Simple",
+    "question": "He _______ video games every day.",
+    "options": [
+      "plays",
+      "playing",
+      "play"
+    ],
+    "answer": "plays",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 2,
+    "category": "Present Simple",
+    "question": "The teacher _______ the news every day.",
+    "options": [
+      "watch",
+      "watches",
+      "watching"
+    ],
+    "answer": "watches",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 3,
+    "category": "Present Simple",
+    "question": "He _______ science every day.",
+    "options": [
+      "study",
+      "studying",
+      "studies"
+    ],
+    "answer": "studies",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 4,
+    "category": "Present Simple",
+    "question": "My brother _______ football every day.",
+    "options": [
+      "play",
+      "playing",
+      "plays"
+    ],
+    "answer": "plays",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 5,
+    "category": "Present Simple",
+    "question": "He _______ some clothes every day.",
+    "options": [
+      "buying",
+      "buys",
+      "buy"
+    ],
+    "answer": "buys",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 6,
+    "category": "Present Simple",
+    "question": "Sarah _______ dinner every day.",
+    "options": [
+      "cook",
+      "cooks",
+      "cooking"
+    ],
+    "answer": "cooks",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 7,
+    "category": "Present Simple",
+    "question": "My friend _______ the house every day.",
+    "options": [
+      "cleans",
+      "cleaning",
+      "clean"
+    ],
+    "answer": "cleans",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 8,
+    "category": "Present Simple",
+    "question": "Ali _______ lunch every day.",
+    "options": [
+      "eats",
+      "eating",
+      "eat"
+    ],
+    "answer": "eats",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 9,
+    "category": "Present Simple",
+    "question": "He _______ basketball every day.",
+    "options": [
+      "plays",
+      "playing",
+      "play"
+    ],
+    "answer": "plays",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 10,
+    "category": "Present Simple",
+    "question": "My brother _______ a movie every day.",
+    "options": [
+      "watches",
+      "watch",
+      "watching"
+    ],
+    "answer": "watches",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 11,
+    "category": "Present Simple",
+    "question": "Ali _______ math every day.",
+    "options": [
+      "study",
+      "studying",
+      "studies"
+    ],
+    "answer": "studies",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 12,
+    "category": "Present Simple",
+    "question": "My friend _______ basketball every day.",
+    "options": [
+      "playing",
+      "plays",
+      "play"
+    ],
+    "answer": "plays",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 13,
+    "category": "Present Simple",
+    "question": "He _______ an email every day.",
+    "options": [
+      "reads",
+      "read",
+      "reading"
+    ],
+    "answer": "reads",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 14,
+    "category": "Present Simple",
+    "question": "My brother _______ water every day.",
+    "options": [
+      "drinking",
+      "drinks",
+      "drink"
+    ],
+    "answer": "drinks",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 15,
+    "category": "Present Simple",
+    "question": "She _______ football every day.",
+    "options": [
+      "play",
+      "playing",
+      "plays"
+    ],
+    "answer": "plays",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 16,
+    "category": "Present Simple",
+    "question": "Ali _______ English every day.",
+    "options": [
+      "study",
+      "studying",
+      "studies"
+    ],
+    "answer": "studies",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 17,
+    "category": "Present Simple",
+    "question": "She _______ dinner every day.",
+    "options": [
+      "eats",
+      "eating",
+      "eat"
+    ],
+    "answer": "eats",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 18,
+    "category": "Present Simple",
+    "question": "My brother _______ a gift every day.",
+    "options": [
+      "buy",
+      "buys",
+      "buying"
+    ],
+    "answer": "buys",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 19,
+    "category": "Present Simple",
+    "question": "Ali _______ dinner every day.",
+    "options": [
+      "cooks",
+      "cooking",
+      "cook"
+    ],
+    "answer": "cooks",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 20,
+    "category": "Present Simple",
+    "question": "The teacher _______ a movie every day.",
+    "options": [
+      "watches",
+      "watch",
+      "watching"
+    ],
+    "answer": "watches",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 21,
+    "category": "Present Simple",
+    "question": "He _______ hard every day.",
+    "options": [
+      "studies",
+      "study",
+      "studying"
+    ],
+    "answer": "studies",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 22,
+    "category": "Present Simple",
+    "question": "Ali _______ the car every day.",
+    "options": [
+      "clean",
+      "cleans",
+      "cleaning"
+    ],
+    "answer": "cleans",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 23,
+    "category": "Present Simple",
+    "question": "The teacher _______ some clothes every day.",
+    "options": [
+      "buy",
+      "buying",
+      "buys"
+    ],
+    "answer": "buys",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 24,
+    "category": "Present Simple",
+    "question": "My brother _______ TV every day.",
+    "options": [
+      "watches",
+      "watch",
+      "watching"
+    ],
+    "answer": "watches",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 25,
+    "category": "Present Simple",
+    "question": "My brother _______ the house every day.",
+    "options": [
+      "clean",
+      "cleans",
+      "cleaning"
+    ],
+    "answer": "cleans",
+    "points": 2,
+    "explanation_ar": "لأن الفاعل مفرد غائب نضيف -s للفعل في المضارع البسيط."
+  },
+  {
+    "id": 26,
+    "category": "Present Simple",
+    "question": "The students _______ a video on weekends.",
+    "options": [
+      "watching",
+      "watch",
+      "watches"
+    ],
+    "answer": "watch",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 27,
+    "category": "Present Simple",
+    "question": "You _______ English on weekends.",
+    "options": [
+      "study",
+      "studying",
+      "studies"
+    ],
+    "answer": "study",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 28,
+    "category": "Present Simple",
+    "question": "We _______ math on weekends.",
+    "options": [
+      "studying",
+      "study",
+      "studies"
+    ],
+    "answer": "study",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 29,
+    "category": "Present Simple",
+    "question": "The students _______ a meal on weekends.",
+    "options": [
+      "cooks",
+      "cook",
+      "cooking"
+    ],
+    "answer": "cook",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 30,
+    "category": "Present Simple",
+    "question": "You _______ water on weekends.",
+    "options": [
+      "drink",
+      "drinks",
+      "drinking"
+    ],
+    "answer": "drink",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 31,
+    "category": "Present Simple",
+    "question": "The students _______ dinner on weekends.",
+    "options": [
+      "cooking",
+      "cooks",
+      "cook"
+    ],
+    "answer": "cook",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 32,
+    "category": "Present Simple",
+    "question": "They _______ video games on weekends.",
+    "options": [
+      "plays",
+      "play",
+      "playing"
+    ],
+    "answer": "play",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 33,
+    "category": "Present Simple",
+    "question": "My parents _______ a gift on weekends.",
+    "options": [
+      "buys",
+      "buying",
+      "buy"
+    ],
+    "answer": "buy",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 34,
+    "category": "Present Simple",
+    "question": "My parents _______ dinner on weekends.",
+    "options": [
+      "eat",
+      "eating",
+      "eats"
+    ],
+    "answer": "eat",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 35,
+    "category": "Present Simple",
+    "question": "They _______ a movie on weekends.",
+    "options": [
+      "watching",
+      "watch",
+      "watches"
+    ],
+    "answer": "watch",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 36,
+    "category": "Present Simple",
+    "question": "They _______ English on weekends.",
+    "options": [
+      "studies",
+      "studying",
+      "study"
+    ],
+    "answer": "study",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 37,
+    "category": "Present Simple",
+    "question": "My parents _______ a meal on weekends.",
+    "options": [
+      "cooks",
+      "cooking",
+      "cook"
+    ],
+    "answer": "cook",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 38,
+    "category": "Present Simple",
+    "question": "The students _______ a report on weekends.",
+    "options": [
+      "writing",
+      "write",
+      "writes"
+    ],
+    "answer": "write",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 39,
+    "category": "Present Simple",
+    "question": "My parents _______ a video on weekends.",
+    "options": [
+      "watches",
+      "watching",
+      "watch"
+    ],
+    "answer": "watch",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 40,
+    "category": "Present Simple",
+    "question": "Ali and Ahmed _______ a car on weekends.",
+    "options": [
+      "buys",
+      "buy",
+      "buying"
+    ],
+    "answer": "buy",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 41,
+    "category": "Present Simple",
+    "question": "You _______ a car on weekends.",
+    "options": [
+      "buys",
+      "buy",
+      "buying"
+    ],
+    "answer": "buy",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 42,
+    "category": "Present Simple",
+    "question": "Ali and Ahmed _______ math on weekends.",
+    "options": [
+      "studying",
+      "study",
+      "studies"
+    ],
+    "answer": "study",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 43,
+    "category": "Present Simple",
+    "question": "They _______ the news on weekends.",
+    "options": [
+      "watches",
+      "watch",
+      "watching"
+    ],
+    "answer": "watch",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 44,
+    "category": "Present Simple",
+    "question": "My parents _______ a gift on weekends.",
+    "options": [
+      "buying",
+      "buy",
+      "buys"
+    ],
+    "answer": "buy",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 45,
+    "category": "Present Simple",
+    "question": "They _______ math on weekends.",
+    "options": [
+      "studies",
+      "study",
+      "studying"
+    ],
+    "answer": "study",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 46,
+    "category": "Present Simple",
+    "question": "Ali and Ahmed _______ math on weekends.",
+    "options": [
+      "studying",
+      "study",
+      "studies"
+    ],
+    "answer": "study",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 47,
+    "category": "Present Simple",
+    "question": "We _______ homework on weekends.",
+    "options": [
+      "writing",
+      "writes",
+      "write"
+    ],
+    "answer": "write",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 48,
+    "category": "Present Simple",
+    "question": "Ali and Ahmed _______ TV on weekends.",
+    "options": [
+      "watches",
+      "watching",
+      "watch"
+    ],
+    "answer": "watch",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 49,
+    "category": "Present Simple",
+    "question": "We _______ TV on weekends.",
+    "options": [
+      "watching",
+      "watches",
+      "watch"
+    ],
+    "answer": "watch",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 50,
+    "category": "Present Simple",
+    "question": "We _______ a book on weekends.",
+    "options": [
+      "read",
+      "reads",
+      "reading"
+    ],
+    "answer": "read",
+    "points": 2,
+    "explanation_ar": "هذه هي صيغة الفعل الصحيحة في المضارع البسيط."
+  },
+  {
+    "id": 51,
+    "category": "Adverbs of Frequency",
+    "question": "He usually _______ dinner.",
+    "options": [
+      "cooks",
+      "cook",
+      "cooking"
+    ],
+    "answer": "cooks",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 52,
+    "category": "Adverbs of Frequency",
+    "question": "My friend never _______ a story.",
+    "options": [
+      "read",
+      "reading",
+      "reads"
+    ],
+    "answer": "reads",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 53,
+    "category": "Adverbs of Frequency",
+    "question": "My brother never _______ math.",
+    "options": [
+      "study",
+      "studies",
+      "studying"
+    ],
+    "answer": "studies",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 54,
+    "category": "Adverbs of Frequency",
+    "question": "My brother often _______ homework.",
+    "options": [
+      "writing",
+      "write",
+      "writes"
+    ],
+    "answer": "writes",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 55,
+    "category": "Adverbs of Frequency",
+    "question": "My brother usually _______ tennis.",
+    "options": [
+      "play",
+      "playing",
+      "plays"
+    ],
+    "answer": "plays",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 56,
+    "category": "Adverbs of Frequency",
+    "question": "My friend never _______ a video.",
+    "options": [
+      "watching",
+      "watches",
+      "watch"
+    ],
+    "answer": "watches",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 57,
+    "category": "Adverbs of Frequency",
+    "question": "He usually _______ homework.",
+    "options": [
+      "writes",
+      "write",
+      "writing"
+    ],
+    "answer": "writes",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 58,
+    "category": "Adverbs of Frequency",
+    "question": "My friend never _______ an apple.",
+    "options": [
+      "eating",
+      "eat",
+      "eats"
+    ],
+    "answer": "eats",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 59,
+    "category": "Adverbs of Frequency",
+    "question": "She often _______ a report.",
+    "options": [
+      "writes",
+      "writing",
+      "write"
+    ],
+    "answer": "writes",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 60,
+    "category": "Adverbs of Frequency",
+    "question": "Sarah usually _______ the car.",
+    "options": [
+      "cleaning",
+      "clean",
+      "cleans"
+    ],
+    "answer": "cleans",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 61,
+    "category": "Adverbs of Frequency",
+    "question": "The teacher usually _______ the house.",
+    "options": [
+      "cleans",
+      "cleaning",
+      "clean"
+    ],
+    "answer": "cleans",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 62,
+    "category": "Adverbs of Frequency",
+    "question": "Ali often _______ science.",
+    "options": [
+      "study",
+      "studying",
+      "studies"
+    ],
+    "answer": "studies",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 63,
+    "category": "Adverbs of Frequency",
+    "question": "Ali always _______ dinner.",
+    "options": [
+      "cooks",
+      "cooking",
+      "cook"
+    ],
+    "answer": "cooks",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 64,
+    "category": "Adverbs of Frequency",
+    "question": "Sarah sometimes _______ the house.",
+    "options": [
+      "cleans",
+      "cleaning",
+      "clean"
+    ],
+    "answer": "cleans",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 65,
+    "category": "Adverbs of Frequency",
+    "question": "She usually _______ a book.",
+    "options": [
+      "reading",
+      "reads",
+      "read"
+    ],
+    "answer": "reads",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 66,
+    "category": "Adverbs of Frequency",
+    "question": "The teacher usually _______ English.",
+    "options": [
+      "studies",
+      "study",
+      "studying"
+    ],
+    "answer": "studies",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 67,
+    "category": "Adverbs of Frequency",
+    "question": "Sarah often _______ basketball.",
+    "options": [
+      "play",
+      "plays",
+      "playing"
+    ],
+    "answer": "plays",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 68,
+    "category": "Adverbs of Frequency",
+    "question": "My brother usually _______ lunch.",
+    "options": [
+      "eat",
+      "eating",
+      "eats"
+    ],
+    "answer": "eats",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 69,
+    "category": "Adverbs of Frequency",
+    "question": "My friend never _______ video games.",
+    "options": [
+      "plays",
+      "play",
+      "playing"
+    ],
+    "answer": "plays",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 70,
+    "category": "Adverbs of Frequency",
+    "question": "Sarah usually _______ tea.",
+    "options": [
+      "drink",
+      "drinks",
+      "drinking"
+    ],
+    "answer": "drinks",
+    "points": 2,
+    "explanation_ar": "ظرف التكرار لا يغير شكل الفعل هنا، والإجابة هي الصيغة الصحيحة وفق القاعدة."
+  },
+  {
+    "id": 71,
+    "category": "Past Simple",
+    "question": "The students _______ a car last night.",
+    "options": [
+      "buy",
+      "buys",
+      "bought"
+    ],
+    "answer": "bought",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 72,
+    "category": "Past Simple",
+    "question": "My brother _______ in Jeddah last night.",
+    "options": [
+      "lives",
+      "live",
+      "lived"
+    ],
+    "answer": "lived",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 73,
+    "category": "Past Simple",
+    "question": "They _______ here last night.",
+    "options": [
+      "lives",
+      "live",
+      "lived"
+    ],
+    "answer": "lived",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 74,
+    "category": "Past Simple",
+    "question": "She _______ by plane last week.",
+    "options": [
+      "travels",
+      "travel",
+      "traveled"
+    ],
+    "answer": "traveled",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 75,
+    "category": "Past Simple",
+    "question": "She _______ with friends last night.",
+    "options": [
+      "travel",
+      "travels",
+      "traveled"
+    ],
+    "answer": "traveled",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 76,
+    "category": "Past Simple",
+    "question": "Sarah _______ by plane last week.",
+    "options": [
+      "travel",
+      "travels",
+      "traveled"
+    ],
+    "answer": "traveled",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 77,
+    "category": "Past Simple",
+    "question": "You _______ in Jeddah last night.",
+    "options": [
+      "lives",
+      "lived",
+      "live"
+    ],
+    "answer": "lived",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 78,
+    "category": "Past Simple",
+    "question": "My brother _______ in Jeddah last night.",
+    "options": [
+      "lived",
+      "live",
+      "lives"
+    ],
+    "answer": "lived",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 79,
+    "category": "Past Simple",
+    "question": "Ali and Ahmed _______ the house last night.",
+    "options": [
+      "clean",
+      "cleans",
+      "cleaned"
+    ],
+    "answer": "cleaned",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 80,
+    "category": "Past Simple",
+    "question": "They _______ juice yesterday.",
+    "options": [
+      "drink",
+      "drinks",
+      "drank"
+    ],
+    "answer": "drank",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 81,
+    "category": "Past Simple",
+    "question": "They _______ the kitchen two days ago.",
+    "options": [
+      "cleaned",
+      "cleans",
+      "clean"
+    ],
+    "answer": "cleaned",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 82,
+    "category": "Past Simple",
+    "question": "The students _______ in Jeddah two days ago.",
+    "options": [
+      "live",
+      "lives",
+      "lived"
+    ],
+    "answer": "lived",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 83,
+    "category": "Past Simple",
+    "question": "You _______ to Dubai yesterday.",
+    "options": [
+      "traveled",
+      "travel",
+      "travels"
+    ],
+    "answer": "traveled",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 84,
+    "category": "Past Simple",
+    "question": "The teacher _______ a movie last week.",
+    "options": [
+      "watches",
+      "watch",
+      "watched"
+    ],
+    "answer": "watched",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 85,
+    "category": "Past Simple",
+    "question": "Sarah _______ football two days ago.",
+    "options": [
+      "played",
+      "play",
+      "plays"
+    ],
+    "answer": "played",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 86,
+    "category": "Past Simple",
+    "question": "My parents _______ a book last week.",
+    "options": [
+      "reads",
+      "reading",
+      "read"
+    ],
+    "answer": "read",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 87,
+    "category": "Past Simple",
+    "question": "You _______ a book last week.",
+    "options": [
+      "reading",
+      "reads",
+      "read"
+    ],
+    "answer": "read",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 88,
+    "category": "Past Simple",
+    "question": "He _______ to the mall two days ago.",
+    "options": [
+      "went",
+      "goes",
+      "go"
+    ],
+    "answer": "went",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 89,
+    "category": "Past Simple",
+    "question": "My friend _______ dinner yesterday.",
+    "options": [
+      "ate",
+      "eat",
+      "eats"
+    ],
+    "answer": "ate",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 90,
+    "category": "Past Simple",
+    "question": "The students _______ the news last week.",
+    "options": [
+      "watch",
+      "watched",
+      "watches"
+    ],
+    "answer": "watched",
+    "points": 2,
+    "explanation_ar": "لأنها الصيغة الثانية للفعل (الماضي البسيط)."
+  },
+  {
+    "id": 91,
+    "category": "Past Simple Negative",
+    "question": "They didn't _______ food yesterday.",
+    "options": [
+      "cooks",
+      "cooked",
+      "cook"
+    ],
+    "answer": "cook",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 92,
+    "category": "Past Simple Negative",
+    "question": "Sarah didn't _______ football yesterday.",
+    "options": [
+      "play",
+      "played",
+      "plays"
+    ],
+    "answer": "play",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 93,
+    "category": "Past Simple Negative",
+    "question": "My friend didn't _______ pizza yesterday.",
+    "options": [
+      "ate",
+      "eats",
+      "eat"
+    ],
+    "answer": "eat",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 94,
+    "category": "Past Simple Negative",
+    "question": "The teacher didn't _______ a meal yesterday.",
+    "options": [
+      "cooks",
+      "cook",
+      "cooked"
+    ],
+    "answer": "cook",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 95,
+    "category": "Past Simple Negative",
+    "question": "My friend didn't _______ a movie yesterday.",
+    "options": [
+      "watched",
+      "watches",
+      "watch"
+    ],
+    "answer": "watch",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 96,
+    "category": "Past Simple Negative",
+    "question": "Ali didn't _______ homework yesterday.",
+    "options": [
+      "writes",
+      "write",
+      "wrote"
+    ],
+    "answer": "write",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 97,
+    "category": "Past Simple Negative",
+    "question": "Ali and Ahmed didn't _______ a gift yesterday.",
+    "options": [
+      "buy",
+      "buys",
+      "bought"
+    ],
+    "answer": "buy",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 98,
+    "category": "Past Simple Negative",
+    "question": "Ali and Ahmed didn't _______ hard yesterday.",
+    "options": [
+      "studies",
+      "study",
+      "studied"
+    ],
+    "answer": "study",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 99,
+    "category": "Past Simple Negative",
+    "question": "The students didn't _______ the kitchen yesterday.",
+    "options": [
+      "cleans",
+      "clean",
+      "cleaned"
+    ],
+    "answer": "clean",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 100,
+    "category": "Past Simple Negative",
+    "question": "She didn't _______ tea yesterday.",
+    "options": [
+      "drank",
+      "drink",
+      "drinks"
+    ],
+    "answer": "drink",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 101,
+    "category": "Past Simple Negative",
+    "question": "He didn't _______ a movie yesterday.",
+    "options": [
+      "watched",
+      "watch",
+      "watches"
+    ],
+    "answer": "watch",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 102,
+    "category": "Past Simple Negative",
+    "question": "You didn't _______ basketball yesterday.",
+    "options": [
+      "played",
+      "play",
+      "plays"
+    ],
+    "answer": "play",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 103,
+    "category": "Past Simple Negative",
+    "question": "Ali didn't _______ pizza yesterday.",
+    "options": [
+      "eats",
+      "ate",
+      "eat"
+    ],
+    "answer": "eat",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 104,
+    "category": "Past Simple Negative",
+    "question": "He didn't _______ an email yesterday.",
+    "options": [
+      "reads",
+      "reading",
+      "read"
+    ],
+    "answer": "read",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 105,
+    "category": "Past Simple Negative",
+    "question": "My parents didn't _______ a gift yesterday.",
+    "options": [
+      "buys",
+      "buy",
+      "bought"
+    ],
+    "answer": "buy",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 106,
+    "category": "Past Simple Negative",
+    "question": "We didn't _______ the car yesterday.",
+    "options": [
+      "cleaned",
+      "clean",
+      "cleans"
+    ],
+    "answer": "clean",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 107,
+    "category": "Past Simple Negative",
+    "question": "Ali didn't _______ a meal yesterday.",
+    "options": [
+      "cooked",
+      "cooks",
+      "cook"
+    ],
+    "answer": "cook",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 108,
+    "category": "Past Simple Negative",
+    "question": "The students didn't _______ basketball yesterday.",
+    "options": [
+      "play",
+      "plays",
+      "played"
+    ],
+    "answer": "play",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 109,
+    "category": "Past Simple Negative",
+    "question": "My parents didn't _______ juice yesterday.",
+    "options": [
+      "drinks",
+      "drink",
+      "drank"
+    ],
+    "answer": "drink",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 110,
+    "category": "Past Simple Negative",
+    "question": "Ali and Ahmed didn't _______ football yesterday.",
+    "options": [
+      "played",
+      "plays",
+      "play"
+    ],
+    "answer": "play",
+    "points": 2,
+    "explanation_ar": "في الجملة المنفية مع 'didn't' نستخدم مصدر الفعل بدون الإضافة، لذلك الإجابة هي المصدر."
+  },
+  {
+    "id": 111,
+    "category": "Used to",
+    "question": "My parents used to _______ tennis.",
+    "options": [
+      "plays",
+      "play",
+      "playing"
+    ],
+    "answer": "play",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 112,
+    "category": "Used to",
+    "question": "She used to _______ an email.",
+    "options": [
+      "reading",
+      "reads",
+      "read"
+    ],
+    "answer": "read",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 113,
+    "category": "Used to",
+    "question": "She used to _______ video games.",
+    "options": [
+      "plays",
+      "play",
+      "playing"
+    ],
+    "answer": "play",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 114,
+    "category": "Used to",
+    "question": "My brother used to _______ a report.",
+    "options": [
+      "write",
+      "writes",
+      "writing"
+    ],
+    "answer": "write",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 115,
+    "category": "Used to",
+    "question": "Ali used to _______ his room.",
+    "options": [
+      "cleaning",
+      "cleans",
+      "clean"
+    ],
+    "answer": "clean",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 116,
+    "category": "Used to",
+    "question": "We used to _______ an apple.",
+    "options": [
+      "eats",
+      "eat",
+      "eating"
+    ],
+    "answer": "eat",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 117,
+    "category": "Used to",
+    "question": "We used to _______ a gift.",
+    "options": [
+      "buys",
+      "buy",
+      "buying"
+    ],
+    "answer": "buy",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 118,
+    "category": "Used to",
+    "question": "My parents used to _______ the news.",
+    "options": [
+      "watch",
+      "watches",
+      "watching"
+    ],
+    "answer": "watch",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 119,
+    "category": "Used to",
+    "question": "Ali used to _______ water.",
+    "options": [
+      "drinks",
+      "drinking",
+      "drink"
+    ],
+    "answer": "drink",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 120,
+    "category": "Used to",
+    "question": "He used to _______ a book.",
+    "options": [
+      "reading",
+      "read",
+      "reads"
+    ],
+    "answer": "read",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 121,
+    "category": "Used to",
+    "question": "My brother used to _______ some clothes.",
+    "options": [
+      "buying",
+      "buys",
+      "buy"
+    ],
+    "answer": "buy",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 122,
+    "category": "Used to",
+    "question": "The teacher used to _______ pizza.",
+    "options": [
+      "eats",
+      "eating",
+      "eat"
+    ],
+    "answer": "eat",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 123,
+    "category": "Used to",
+    "question": "My parents used to _______ video games.",
+    "options": [
+      "plays",
+      "playing",
+      "play"
+    ],
+    "answer": "play",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 124,
+    "category": "Used to",
+    "question": "The students used to _______ English.",
+    "options": [
+      "studying",
+      "studies",
+      "study"
+    ],
+    "answer": "study",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 125,
+    "category": "Used to",
+    "question": "He used to _______ English.",
+    "options": [
+      "study",
+      "studies",
+      "studying"
+    ],
+    "answer": "study",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 126,
+    "category": "Used to",
+    "question": "My parents used to _______ an email.",
+    "options": [
+      "reading",
+      "read",
+      "reads"
+    ],
+    "answer": "read",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 127,
+    "category": "Used to",
+    "question": "They used to _______ an email.",
+    "options": [
+      "read",
+      "reading",
+      "reads"
+    ],
+    "answer": "read",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 128,
+    "category": "Used to",
+    "question": "They used to _______ hard.",
+    "options": [
+      "studying",
+      "studies",
+      "study"
+    ],
+    "answer": "study",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 129,
+    "category": "Used to",
+    "question": "The students used to _______ tennis.",
+    "options": [
+      "play",
+      "playing",
+      "plays"
+    ],
+    "answer": "play",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 130,
+    "category": "Used to",
+    "question": "Ali used to _______ an apple.",
+    "options": [
+      "eating",
+      "eat",
+      "eats"
+    ],
+    "answer": "eat",
+    "points": 2,
+    "explanation_ar": "بعد 'used to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 131,
+    "category": "Future (Going to)",
+    "question": "Sarah is going to _______ science tomorrow.",
+    "options": [
+      "studying",
+      "study",
+      "studies"
+    ],
+    "answer": "study",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 132,
+    "category": "Future (Going to)",
+    "question": "She is going to _______ lunch tomorrow.",
+    "options": [
+      "eat",
+      "eats",
+      "eating"
+    ],
+    "answer": "eat",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 133,
+    "category": "Future (Going to)",
+    "question": "He is going to _______ the house tomorrow.",
+    "options": [
+      "clean",
+      "cleaning",
+      "cleans"
+    ],
+    "answer": "clean",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 134,
+    "category": "Future (Going to)",
+    "question": "She is going to _______ a gift tomorrow.",
+    "options": [
+      "buy",
+      "buys",
+      "buying"
+    ],
+    "answer": "buy",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 135,
+    "category": "Future (Going to)",
+    "question": "Ali is going to _______ hard tomorrow.",
+    "options": [
+      "study",
+      "studying",
+      "studies"
+    ],
+    "answer": "study",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 136,
+    "category": "Future (Going to)",
+    "question": "He is going to _______ dinner tomorrow.",
+    "options": [
+      "eat",
+      "eating",
+      "eats"
+    ],
+    "answer": "eat",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 137,
+    "category": "Future (Going to)",
+    "question": "Ali is going to _______ coffee tomorrow.",
+    "options": [
+      "drinks",
+      "drinking",
+      "drink"
+    ],
+    "answer": "drink",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 138,
+    "category": "Future (Going to)",
+    "question": "He is going to _______ pizza tomorrow.",
+    "options": [
+      "eats",
+      "eating",
+      "eat"
+    ],
+    "answer": "eat",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 139,
+    "category": "Future (Going to)",
+    "question": "She is going to _______ a report tomorrow.",
+    "options": [
+      "write",
+      "writing",
+      "writes"
+    ],
+    "answer": "write",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 140,
+    "category": "Future (Going to)",
+    "question": "She is going to _______ a story tomorrow.",
+    "options": [
+      "reading",
+      "reads",
+      "read"
+    ],
+    "answer": "read",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 141,
+    "category": "Future (Going to)",
+    "question": "She is going to _______ a video tomorrow.",
+    "options": [
+      "watch",
+      "watches",
+      "watching"
+    ],
+    "answer": "watch",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 142,
+    "category": "Future (Going to)",
+    "question": "She is going to _______ football tomorrow.",
+    "options": [
+      "play",
+      "plays",
+      "playing"
+    ],
+    "answer": "play",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 143,
+    "category": "Future (Going to)",
+    "question": "My brother is going to _______ tea tomorrow.",
+    "options": [
+      "drinking",
+      "drinks",
+      "drink"
+    ],
+    "answer": "drink",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 144,
+    "category": "Future (Going to)",
+    "question": "My brother is going to _______ hard tomorrow.",
+    "options": [
+      "study",
+      "studies",
+      "studying"
+    ],
+    "answer": "study",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 145,
+    "category": "Future (Going to)",
+    "question": "She is going to _______ a book tomorrow.",
+    "options": [
+      "reads",
+      "reading",
+      "read"
+    ],
+    "answer": "read",
+    "points": 2,
+    "explanation_ar": "بعد 'be going to' نستخدم مصدر الفعل بدون -ing."
+  },
+  {
+    "id": 146,
+    "category": "Prepositions",
+    "question": "I will see you _______ night.",
+    "options": [
+      "at",
+      "in",
+      "on"
+    ],
+    "answer": "at",
+    "points": 2,
+    "explanation_ar": "نستخدم 'at' للأوقات والساعة (مثلاً 'at 7:00')."
+  },
+  {
+    "id": 147,
+    "category": "Prepositions",
+    "question": "I will see you _______ the morning.",
+    "options": [
+      "on",
+      "at",
+      "in"
+    ],
+    "answer": "in",
+    "points": 2,
+    "explanation_ar": "نستخدم 'in' للأشهر والمجموعات الزمنية مثل 'in May' أو 'in the morning'."
+  },
+  {
+    "id": 148,
+    "category": "Prepositions",
+    "question": "I will see you _______ the morning.",
+    "options": [
+      "on",
+      "at",
+      "in"
+    ],
+    "answer": "in",
+    "points": 2,
+    "explanation_ar": "نستخدم 'in' للأشهر والمجموعات الزمنية مثل 'in May' أو 'in the morning'."
+  },
+  {
+    "id": 149,
+    "category": "Prepositions",
+    "question": "I will see you _______ 7:00.",
+    "options": [
+      "on",
+      "at",
+      "in"
+    ],
+    "answer": "at",
+    "points": 2,
+    "explanation_ar": "نستخدم 'at' للأوقات والساعة (مثلاً 'at 7:00')."
+  },
+  {
+    "id": 150,
+    "category": "Prepositions",
+    "question": "I will see you _______ the morning.",
+    "options": [
+      "on",
+      "in",
+      "at"
+    ],
+    "answer": "in",
+    "points": 2,
+    "explanation_ar": "نستخدم 'in' للأشهر والمجموعات الزمنية مثل 'in May' أو 'in the morning'."
+  },
+  {
+    "id": 151,
+    "category": "Prepositions",
+    "question": "I will see you _______ Monday.",
+    "options": [
+      "at",
+      "in",
+      "on"
+    ],
+    "answer": "on",
+    "points": 2,
+    "explanation_ar": "نستخدم 'on' لأيام الأسبوع والتواريخ (مثلاً 'on Monday')."
+  },
+  {
+    "id": 152,
+    "category": "Prepositions",
+    "question": "I will see you _______ night.",
+    "options": [
+      "at",
+      "on",
+      "in"
+    ],
+    "answer": "at",
+    "points": 2,
+    "explanation_ar": "نستخدم 'at' للأوقات والساعة (مثلاً 'at 7:00')."
+  },
+  {
+    "id": 153,
+    "category": "Prepositions",
+    "question": "I will see you _______ 7:00.",
+    "options": [
+      "in",
+      "at",
+      "on"
+    ],
+    "answer": "at",
+    "points": 2,
+    "explanation_ar": "نستخدم 'at' للأوقات والساعة (مثلاً 'at 7:00')."
+  },
+  {
+    "id": 154,
+    "category": "Prepositions",
+    "question": "I will see you _______ night.",
+    "options": [
+      "on",
+      "at",
+      "in"
+    ],
+    "answer": "at",
+    "points": 2,
+    "explanation_ar": "نستخدم 'at' للأوقات والساعة (مثلاً 'at 7:00')."
+  },
+  {
+    "id": 155,
+    "category": "Prepositions",
+    "question": "I will see you _______ 7:00.",
+    "options": [
+      "at",
+      "in",
+      "on"
+    ],
+    "answer": "at",
+    "points": 2,
+    "explanation_ar": "نستخدم 'at' للأوقات والساعة (مثلاً 'at 7:00')."
+  },
+  {
+    "id": 156,
+    "category": "Prepositions",
+    "question": "I will see you _______ May.",
+    "options": [
+      "at",
+      "in",
+      "on"
+    ],
+    "answer": "in",
+    "points": 2,
+    "explanation_ar": "نستخدم 'in' للأشهر والمجموعات الزمنية مثل 'in May' أو 'in the morning'."
+  },
+  {
+    "id": 157,
+    "category": "Prepositions",
+    "question": "I will see you _______ May.",
+    "options": [
+      "in",
+      "on",
+      "at"
+    ],
+    "answer": "in",
+    "points": 2,
+    "explanation_ar": "نستخدم 'in' للأشهر والمجموعات الزمنية مثل 'in May' أو 'in the morning'."
+  },
+  {
+    "id": 158,
+    "category": "Prepositions",
+    "question": "I will see you _______ Friday.",
+    "options": [
+      "on",
+      "in",
+      "at"
+    ],
+    "answer": "on",
+    "points": 2,
+    "explanation_ar": "نستخدم 'on' لأيام الأسبوع والتواريخ (مثلاً 'on Monday')."
+  },
+  {
+    "id": 159,
+    "category": "Prepositions",
+    "question": "I will see you _______ the morning.",
+    "options": [
+      "at",
+      "in",
+      "on"
+    ],
+    "answer": "in",
+    "points": 2,
+    "explanation_ar": "نستخدم 'in' للأشهر والمجموعات الزمنية مثل 'in May' أو 'in the morning'."
+  },
+  {
+    "id": 160,
+    "category": "Prepositions",
+    "question": "I will see you _______ May.",
+    "options": [
+      "on",
+      "at",
+      "in"
+    ],
+    "answer": "in",
+    "points": 2,
+    "explanation_ar": "نستخدم 'in' للأشهر والمجموعات الزمنية مثل 'in May' أو 'in the morning'."
+  },
+  {
+    "id": 161,
+    "category": "Count/Non-count",
+    "question": "How _______ apples are there?",
+    "options": [
+      "many",
+      "much",
+      "long"
+    ],
+    "answer": "many",
+    "points": 2,
+    "explanation_ar": "لأن الاسم قابل للعد (countable) نستخدم 'many'."
+  },
+  {
+    "id": 162,
+    "category": "Count/Non-count",
+    "question": "How _______ money do you have?",
+    "options": [
+      "much",
+      "often",
+      "many"
+    ],
+    "answer": "much",
+    "points": 2,
+    "explanation_ar": "لأن الاسم غير قابل للعد (uncountable) نستخدم 'much'."
+  },
+  {
+    "id": 163,
+    "category": "Count/Non-count",
+    "question": "How _______ cars are there?",
+    "options": [
+      "many",
+      "long",
+      "much"
+    ],
+    "answer": "many",
+    "points": 2,
+    "explanation_ar": "لأن الاسم قابل للعد (countable) نستخدم 'many'."
+  },
+  {
+    "id": 164,
+    "category": "Count/Non-count",
+    "question": "How _______ students are there?",
+    "options": [
+      "long",
+      "many",
+      "much"
+    ],
+    "answer": "many",
+    "points": 2,
+    "explanation_ar": "لأن الاسم قابل للعد (countable) نستخدم 'many'."
+  },
+  {
+    "id": 165,
+    "category": "Count/Non-count",
+    "question": "How _______ milk do you have?",
+    "options": [
+      "often",
+      "many",
+      "much"
+    ],
+    "answer": "much",
+    "points": 2,
+    "explanation_ar": "لأن الاسم غير قابل للعد (uncountable) نستخدم 'much'."
+  },
+  {
+    "id": 166,
+    "category": "Count/Non-count",
+    "question": "How _______ apples are there?",
+    "options": [
+      "much",
+      "many",
+      "long"
+    ],
+    "answer": "many",
+    "points": 2,
+    "explanation_ar": "لأن الاسم قابل للعد (countable) نستخدم 'many'."
+  },
+  {
+    "id": 167,
+    "category": "Count/Non-count",
+    "question": "How _______ milk do you have?",
+    "options": [
+      "much",
+      "often",
+      "many"
+    ],
+    "answer": "much",
+    "points": 2,
+    "explanation_ar": "لأن الاسم غير قابل للعد (uncountable) نستخدم 'much'."
+  },
+  {
+    "id": 168,
+    "category": "Count/Non-count",
+    "question": "How _______ cars are there?",
+    "options": [
+      "many",
+      "much",
+      "long"
+    ],
+    "answer": "many",
+    "points": 2,
+    "explanation_ar": "لأن الاسم قابل للعد (countable) نستخدم 'many'."
+  },
+  {
+    "id": 169,
+    "category": "Count/Non-count",
+    "question": "How _______ sugar do you have?",
+    "options": [
+      "often",
+      "much",
+      "many"
+    ],
+    "answer": "much",
+    "points": 2,
+    "explanation_ar": "لأن الاسم غير قابل للعد (uncountable) نستخدم 'much'."
+  },
+  {
+    "id": 170,
+    "category": "Count/Non-count",
+    "question": "How _______ water do you have?",
+    "options": [
+      "many",
+      "often",
+      "much"
+    ],
+    "answer": "much",
+    "points": 2,
+    "explanation_ar": "لأن الاسم غير قابل للعد (uncountable) نستخدم 'much'."
+  },
+  {
+    "id": 171,
+    "category": "Count/Non-count",
+    "question": "How _______ students are there?",
+    "options": [
+      "long",
+      "many",
+      "much"
+    ],
+    "answer": "many",
+    "points": 2,
+    "explanation_ar": "لأن الاسم قابل للعد (countable) نستخدم 'many'."
+  },
+  {
+    "id": 172,
+    "category": "Count/Non-count",
+    "question": "How _______ cars are there?",
+    "options": [
+      "many",
+      "much",
+      "long"
+    ],
+    "answer": "many",
+    "points": 2,
+    "explanation_ar": "لأن الاسم قابل للعد (countable) نستخدم 'many'."
+  },
+  {
+    "id": 173,
+    "category": "Count/Non-count",
+    "question": "How _______ students are there?",
+    "options": [
+      "long",
+      "many",
+      "much"
+    ],
+    "answer": "many",
+    "points": 2,
+    "explanation_ar": "لأن الاسم قابل للعد (countable) نستخدم 'many'."
+  },
+  {
+    "id": 174,
+    "category": "Count/Non-count",
+    "question": "How _______ cars are there?",
+    "options": [
+      "many",
+      "much",
+      "long"
+    ],
+    "answer": "many",
+    "points": 2,
+    "explanation_ar": "لأن الاسم قابل للعد (countable) نستخدم 'many'."
+  },
+  {
+    "id": 175,
+    "category": "Count/Non-count",
+    "question": "How _______ rice do you have?",
+    "options": [
+      "many",
+      "much",
+      "often"
+    ],
+    "answer": "much",
+    "points": 2,
+    "explanation_ar": "لأن الاسم غير قابل للعد (uncountable) نستخدم 'much'."
+  },
+  {
+    "id": 176,
+    "category": "Some/Any",
+    "question": "I want _______ water.",
+    "options": [
+      "any",
+      "many",
+      "some"
+    ],
+    "answer": "some",
+    "points": 2,
+    "explanation_ar": "نستخدم 'some' في الجمل الإيجابية عندما نريد كمية غير محددة."
+  },
+  {
+    "id": 177,
+    "category": "Some/Any",
+    "question": "I want _______ water.",
+    "options": [
+      "any",
+      "some",
+      "many"
+    ],
+    "answer": "some",
+    "points": 2,
+    "explanation_ar": "نستخدم 'some' في الجمل الإيجابية عندما نريد كمية غير محددة."
+  },
+  {
+    "id": 178,
+    "category": "Some/Any",
+    "question": "I want _______ water.",
+    "options": [
+      "many",
+      "some",
+      "any"
+    ],
+    "answer": "some",
+    "points": 2,
+    "explanation_ar": "نستخدم 'some' في الجمل الإيجابية عندما نريد كمية غير محددة."
+  },
+  {
+    "id": 179,
+    "category": "Some/Any",
+    "question": "I want _______ water.",
+    "options": [
+      "many",
+      "some",
+      "any"
+    ],
+    "answer": "some",
+    "points": 2,
+    "explanation_ar": "نستخدم 'some' في الجمل الإيجابية عندما نريد كمية غير محددة."
+  },
+  {
+    "id": 180,
+    "category": "Some/Any",
+    "question": "I want _______ water.",
+    "options": [
+      "any",
+      "many",
+      "some"
+    ],
+    "answer": "some",
+    "points": 2,
+    "explanation_ar": "نستخدم 'some' في الجمل الإيجابية عندما نريد كمية غير محددة."
+  },
+  {
+    "id": 181,
+    "category": "Some/Any",
+    "question": "I want _______ water.",
+    "options": [
+      "some",
+      "many",
+      "any"
+    ],
+    "answer": "some",
+    "points": 2,
+    "explanation_ar": "نستخدم 'some' في الجمل الإيجابية عندما نريد كمية غير محددة."
+  },
+  {
+    "id": 182,
+    "category": "Some/Any",
+    "question": "I want _______ water.",
+    "options": [
+      "many",
+      "some",
+      "any"
+    ],
+    "answer": "some",
+    "points": 2,
+    "explanation_ar": "نستخدم 'some' في الجمل الإيجابية عندما نريد كمية غير محددة."
+  },
+  {
+    "id": 183,
+    "category": "Some/Any",
+    "question": "I want _______ water.",
+    "options": [
+      "any",
+      "many",
+      "some"
+    ],
+    "answer": "some",
+    "points": 2,
+    "explanation_ar": "نستخدم 'some' في الجمل الإيجابية عندما نريد كمية غير محددة."
+  },
+  {
+    "id": 184,
+    "category": "Some/Any",
+    "question": "I want _______ water.",
+    "options": [
+      "some",
+      "any",
+      "many"
+    ],
+    "answer": "some",
+    "points": 2,
+    "explanation_ar": "نستخدم 'some' في الجمل الإيجابية عندما نريد كمية غير محددة."
+  },
+  {
+    "id": 185,
+    "category": "Some/Any",
+    "question": "I want _______ water.",
+    "options": [
+      "some",
+      "any",
+      "many"
+    ],
+    "answer": "some",
+    "points": 2,
+    "explanation_ar": "نستخدم 'some' في الجمل الإيجابية عندما نريد كمية غير محددة."
+  },
+  {
+    "id": 186,
+    "category": "Some/Any",
+    "question": "Do you have _______ money?",
+    "options": [
+      "some",
+      "any",
+      "a few"
+    ],
+    "answer": "any",
+    "points": 2,
+    "explanation_ar": "نستخدم 'any' عادةً في الأسئلة أو النفي."
+  },
+  {
+    "id": 187,
+    "category": "Some/Any",
+    "question": "I want _______ water.",
+    "options": [
+      "some",
+      "many",
+      "any"
+    ],
+    "answer": "some",
+    "points": 2,
+    "explanation_ar": "نستخدم 'some' في الجمل الإيجابية عندما نريد كمية غير محددة."
+  },
+  {
+    "id": 188,
+    "category": "Some/Any",
+    "question": "I want _______ water.",
+    "options": [
+      "many",
+      "some",
+      "any"
+    ],
+    "answer": "some",
+    "points": 2,
+    "explanation_ar": "نستخدم 'some' في الجمل الإيجابية عندما نريد كمية غير محددة."
+  },
+  {
+    "id": 189,
+    "category": "Some/Any",
+    "question": "I want _______ water.",
+    "options": [
+      "any",
+      "some",
+      "many"
+    ],
+    "answer": "some",
+    "points": 2,
+    "explanation_ar": "نستخدم 'some' في الجمل الإيجابية عندما نريد كمية غير محددة."
+  },
+  {
+    "id": 190,
+    "category": "Some/Any",
+    "question": "I want _______ water.",
+    "options": [
+      "many",
+      "some",
+      "any"
+    ],
+    "answer": "some",
+    "points": 2,
+    "explanation_ar": "نستخدم 'some' في الجمل الإيجابية عندما نريد كمية غير محددة."
+  },
+  {
+    "id": 191,
+    "category": "Pronouns",
+    "question": "I want _______ to eat.",
+    "options": [
+      "anything",
+      "nothing",
+      "something"
+    ],
+    "answer": "something",
+    "points": 2,
+    "explanation_ar": "نستخدم 'something' في الجمل الإيجابية للتعبير عن شيء غير محدد."
+  },
+  {
+    "id": 192,
+    "category": "Pronouns",
+    "question": "I want _______ to eat.",
+    "options": [
+      "anything",
+      "nothing",
+      "something"
+    ],
+    "answer": "something",
+    "points": 2,
+    "explanation_ar": "نستخدم 'something' في الجمل الإيجابية للتعبير عن شيء غير محدد."
+  },
+  {
+    "id": 193,
+    "category": "Pronouns",
+    "question": "I want _______ to eat.",
+    "options": [
+      "something",
+      "anything",
+      "nothing"
+    ],
+    "answer": "something",
+    "points": 2,
+    "explanation_ar": "نستخدم 'something' في الجمل الإيجابية للتعبير عن شيء غير محدد."
+  },
+  {
+    "id": 194,
+    "category": "Pronouns",
+    "question": "I want _______ to eat.",
+    "options": [
+      "something",
+      "nothing",
+      "anything"
+    ],
+    "answer": "something",
+    "points": 2,
+    "explanation_ar": "نستخدم 'something' في الجمل الإيجابية للتعبير عن شيء غير محدد."
+  },
+  {
+    "id": 195,
+    "category": "Pronouns",
+    "question": "I want _______ to eat.",
+    "options": [
+      "something",
+      "nothing",
+      "anything"
+    ],
+    "answer": "something",
+    "points": 2,
+    "explanation_ar": "نستخدم 'something' في الجمل الإيجابية للتعبير عن شيء غير محدد."
+  },
+  {
+    "id": 196,
+    "category": "Pronouns",
+    "question": "I want _______ to eat.",
+    "options": [
+      "something",
+      "anything",
+      "nothing"
+    ],
+    "answer": "something",
+    "points": 2,
+    "explanation_ar": "نستخدم 'something' في الجمل الإيجابية للتعبير عن شيء غير محدد."
+  },
+  {
+    "id": 197,
+    "category": "Pronouns",
+    "question": "I want _______ to eat.",
+    "options": [
+      "something",
+      "nothing",
+      "anything"
+    ],
+    "answer": "something",
+    "points": 2,
+    "explanation_ar": "نستخدم 'something' في الجمل الإيجابية للتعبير عن شيء غير محدد."
+  },
+  {
+    "id": 198,
+    "category": "Pronouns",
+    "question": "I want _______ to eat.",
+    "options": [
+      "nothing",
+      "something",
+      "anything"
+    ],
+    "answer": "something",
+    "points": 2,
+    "explanation_ar": "نستخدم 'something' في الجمل الإيجابية للتعبير عن شيء غير محدد."
+  },
+  {
+    "id": 199,
+    "category": "Pronouns",
+    "question": "I want _______ to eat.",
+    "options": [
+      "nothing",
+      "something",
+      "anything"
+    ],
+    "answer": "something",
+    "points": 2,
+    "explanation_ar": "نستخدم 'something' في الجمل الإيجابية للتعبير عن شيء غير محدد."
+  },
+  {
+    "id": 200,
+    "category": "Pronouns",
+    "question": "I want _______ to eat.",
+    "options": [
+      "something",
+      "nothing",
+      "anything"
+    ],
+    "answer": "something",
+    "points": 2,
+    "explanation_ar": "نستخدم 'something' في الجمل الإيجابية للتعبير عن شيء غير محدد."
+  }
+]

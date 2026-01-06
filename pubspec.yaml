@@ -1,0 +1,47 @@
+name: english_test
+description: "A new Flutter project."
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icon.png
+    - lib/3mtwst/my_language/morphology.json
+    - lib/3mtwst/my_language/nho.json
+    - lib/3mtwst/my_language/sarf.json
+    - lib/3mtwst/my_language/spelling.json
+    - lib/3mtwst/english/quistions.json
+    - lib/3mtwst/english/quistions_backup.json
+    - lib/3mtwst/english/quistions_with_explanations.json
+    - lib/6ibtdaee/scincee/cells.json
+    - lib/6ibtdaee/scincee/ingsam.json
+    - lib/6ibtdaee/scincee/jihaz.json
+    - lib/6ibtdaee/scincee/quiz.json
+    - lib/6ibtdaee/scincee/rightwrong.json
